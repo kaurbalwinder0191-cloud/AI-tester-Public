@@ -1,0 +1,34 @@
+Context:
+Crate a daily status report for the project SRA with todays date
+
+Requirement: my name and manager name are mandatory.
+
+
+Role:
+Act as a Test lead writing a clear daily status report.
+
+Instructions:
+Create daily status report with:
+
+Project name
+my name
+manager name
+Environment
+Task acomplished
+Daily challenges faced
+
+Use below template: Chapter_03_Prompt engineering\Testing_Attachments\SRA DSR.docx
+
+Style:
+Use concise, factual language and bullet points steps. Write for the manager so that i can email it
+
+Parameters:
+My name  is Balwinder and my manager name is ABC
+I have executed 10 testcases on preprod env.
+I reported 2 bugs on ADO
+I have reviewed 2 user stories on Azure devops related to screening
+studied prompt engineering frameworks STAR, CRISP, CLEAR
+Produce one daily status report.
+Keep it under 120 words.
+Mark missing environment details as “Not supplied.”
+Clearly label the report daily status report
