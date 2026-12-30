@@ -1,0 +1,5 @@
+my_tuple = (1,2,3,2)
+list = list(my_tuple)
+print(list)
+t = tuple(list)
+print(t)
